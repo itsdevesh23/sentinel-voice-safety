@@ -1,0 +1,22 @@
+services:
+  sentinel:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - SENTINEL_ENV=production
+      - SENTINEL_DATABASE_URL=sqlite:///./data_store/sentinel.db
+      - SENTINEL_AUTO_SEED_SAMPLE_DATA=true
+      - SENTINEL_ENABLE_SEMANTIC_DETECTOR=true
+    volumes:
+      - sentinel_data:/app/data_store
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  sentinel_data:
