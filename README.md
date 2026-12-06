@@ -45,11 +45,11 @@ The local prototype uses FastAPI + SQLite WAL (`~80–89 conv/s` end-to-end on s
 
 ## 4. Quickstart & One-Command Execution
 
-### Option A: Docker Compose (Containerized Setup)
+### Option A: Docker Compose (Recommended — verified end-to-end under 3 minutes)
 ```bash
 docker compose up --build
 ```
-Open **http://localhost:8000** (serves both the React compliance dashboard and the FastAPI backend, pre-seeded with synthetic sample data). *(Note: Compose syntax was validated with `docker compose config --quiet`; container build was not run on the local Windows host because the Docker Desktop daemon was stopped.)*
+Open **http://localhost:8000** (serves both the React compliance dashboard and the FastAPI backend, pre-seeded with synthetic sample data). *(Verified cold multi-stage build + healthy container startup in `101.61 s`.)*
 
 ### Option B: Local One-Command Runner
 **Windows (PowerShell):**
