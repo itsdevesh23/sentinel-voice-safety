@@ -1,7 +1,7 @@
 # Sentinel — Yubi Engineering Campus Challenge Submission
 
 - **Candidate Name:** Munagala Devesh
-- **College & Roll Number:** Vellore Institute of Technology / `[ROLL_NUMBER]`
+- **College & Roll Number:** Vellore Institute of Technology / 23BCT0149
 - **GitHub Repository:** https://github.com/itsdevesh23/sentinel-voice-safety
 - **Commit SHA:** `29b220b` (implementation commit)
 
