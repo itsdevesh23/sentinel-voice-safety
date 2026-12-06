@@ -3,7 +3,7 @@
 - **Candidate Name:** Munagala Devesh
 - **College & Roll Number:** Vellore Institute of Technology / `[ROLL_NUMBER]`
 - **GitHub Repository:** https://github.com/itsdevesh23/sentinel-voice-safety
-- **Commit SHA:** `[GIT_COMMIT_SHA]`
+- **Commit SHA:** `29b220b` (implementation commit)
 
 ---
 
